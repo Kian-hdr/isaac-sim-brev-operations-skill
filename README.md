@@ -9,11 +9,15 @@ GPU runs, preserve evidence, review media, and verify shutdown. It is a workflow
 documentation toolkit, not a simulator, robot controller, training implementation,
 cloud provisioner, or automated dashboard.
 
-<!-- direct-downloads -->
-[![Download skill ZIP](https://img.shields.io/badge/Download%20skill%20ZIP-24292F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Kian-hdr/isaac-sim-brev-operations/releases/download/v1.1.1/Isaac_Sim_Brev_Operations_v1.1.1.zip)
+## Download
 
-[Download skill ZIP](https://github.com/Kian-hdr/isaac-sim-brev-operations/releases/download/v1.1.1/Isaac_Sim_Brev_Operations_v1.1.1.zip) · [Release v1.1.1](https://github.com/Kian-hdr/isaac-sim-brev-operations/releases/tag/v1.1.1)
-<!-- /direct-downloads -->
+<p>
+<a href="https://github.com/Kian-hdr/isaac-sim-brev-operations/releases/download/v1.1.1/Isaac_Sim_Brev_Operations_v1.1.1.zip"><img src="docs/assets/downloads/download_1.svg" width="240" height="48" alt="Download ZIP"></a>
+</p>
+
+[skill ZIP · v1.1.1](https://github.com/Kian-hdr/isaac-sim-brev-operations/releases/download/v1.1.1/Isaac_Sim_Brev_Operations_v1.1.1.zip)
+
+[Release notes](https://github.com/Kian-hdr/isaac-sim-brev-operations/releases/tag/v1.1.1)
 
 **Start here:** copy the setup prompt below into your AI coding assistant.
 [Dedicated setup prompt](SETUP_PROMPT.md) • [Validation scope](VALIDATION.md)
