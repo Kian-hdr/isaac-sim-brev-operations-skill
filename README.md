@@ -1,4 +1,4 @@
-# Isaac Sim and Brev Operations
+<p align="center"><strong>Isaac Sim and Brev Operations</strong></p>
 
 A reusable AI coding assistant skill for planning and operating NVIDIA Isaac Sim and
 Isaac Lab projects, locally or on NVIDIA Brev. It combines execution guidance with
@@ -9,9 +9,7 @@ GPU runs, preserve evidence, review media, and verify shutdown. It is a workflow
 documentation toolkit, not a simulator, robot controller, training implementation,
 cloud provisioner, or automated dashboard.
 
-## Download
-
-<p>
+<p align="center">
 <a href="https://github.com/Kian-hdr/isaac-sim-brev-operations/releases/download/v1.1.1/Isaac_Sim_Brev_Operations_v1.1.1.zip"><img src="docs/assets/downloads/download_1.svg" width="240" height="48" alt="Download ZIP"></a>
 </p>
 
