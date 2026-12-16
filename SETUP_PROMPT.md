@@ -5,7 +5,7 @@ and internet access. This installs the skill and validates its local tools. An a
 without those capabilities can explain the manual steps but cannot execute them.
 
 ```text
-Set up https://github.com/Kian-hdr/isaac-sim-brev-operations on this machine.
+Set up https://github.com/Kian-hdr/isaac-sim-brev-operations-skill on this machine.
 Complete the safe local setup, rather than only giving me instructions.
 
 1. Detect my OS, shell, Python version, Git availability, and coding assistant's
@@ -13,9 +13,9 @@ Complete the safe local setup, rather than only giving me instructions.
    install it using an appropriate trusted method when authorized; otherwise explain
    the exact manual step. Never change system Python or security settings.
 2. Download release v1.1.1 into a new, uniquely named directory. Prefer:
-   git clone --branch v1.1.1 --depth 1 https://github.com/Kian-hdr/isaac-sim-brev-operations.git
+   git clone --branch v1.1.1 --depth 1 https://github.com/Kian-hdr/isaac-sim-brev-operations-skill.git
    If Git is unavailable, download and extract:
-   https://github.com/Kian-hdr/isaac-sim-brev-operations/archive/refs/tags/v1.1.1.zip
+   https://github.com/Kian-hdr/isaac-sim-brev-operations-skill/archive/refs/tags/v1.1.1.zip
    Do not overwrite an existing checkout. Record the source URL and version.
 3. Read README.md, SKILL.md, SETUP_PROMPT.md, NOTICE.md, and
    references/execution-standard.md before executing the downloaded scripts.

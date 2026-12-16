@@ -10,12 +10,12 @@ documentation toolkit, not a simulator, robot controller, training implementatio
 cloud provisioner, or automated dashboard.
 
 <p align="center">
-<a href="https://github.com/Kian-hdr/isaac-sim-brev-operations/releases/download/v1.1.1/Isaac_Sim_Brev_Operations_v1.1.1.zip"><img src="docs/assets/downloads/download_1.svg" width="240" height="48" alt="Download ZIP"></a>
+<a href="https://github.com/Kian-hdr/isaac-sim-brev-operations-skill/releases/download/v1.1.1/Isaac_Sim_Brev_Operations_v1.1.1.zip"><img src="docs/assets/downloads/download_1.svg" width="240" height="48" alt="Download ZIP"></a>
 </p>
 
-[skill ZIP · v1.1.1](https://github.com/Kian-hdr/isaac-sim-brev-operations/releases/download/v1.1.1/Isaac_Sim_Brev_Operations_v1.1.1.zip)
+[skill ZIP · v1.1.1](https://github.com/Kian-hdr/isaac-sim-brev-operations-skill/releases/download/v1.1.1/Isaac_Sim_Brev_Operations_v1.1.1.zip)
 
-[Release notes](https://github.com/Kian-hdr/isaac-sim-brev-operations/releases/tag/v1.1.1)
+[Release notes](https://github.com/Kian-hdr/isaac-sim-brev-operations-skill/releases/tag/v1.1.1)
 
 **Start here:** copy the setup prompt below into your AI coding assistant.
 [Dedicated setup prompt](SETUP_PROMPT.md) • [Validation scope](VALIDATION.md)
@@ -23,7 +23,7 @@ cloud provisioner, or automated dashboard.
 ## Copy-ready setup prompt
 
 ```text
-Set up https://github.com/Kian-hdr/isaac-sim-brev-operations on this machine.
+Set up https://github.com/Kian-hdr/isaac-sim-brev-operations-skill on this machine.
 Complete the safe local setup, rather than only giving me instructions.
 
 1. Detect my OS, shell, Python version, Git availability, and coding assistant's
@@ -31,9 +31,9 @@ Complete the safe local setup, rather than only giving me instructions.
    install it using an appropriate trusted method when authorized; otherwise explain
    the exact manual step. Never change system Python or security settings.
 2. Download release v1.1.1 into a new, uniquely named directory. Prefer:
-   git clone --branch v1.1.1 --depth 1 https://github.com/Kian-hdr/isaac-sim-brev-operations.git
+   git clone --branch v1.1.1 --depth 1 https://github.com/Kian-hdr/isaac-sim-brev-operations-skill.git
    If Git is unavailable, download and extract:
-   https://github.com/Kian-hdr/isaac-sim-brev-operations/archive/refs/tags/v1.1.1.zip
+   https://github.com/Kian-hdr/isaac-sim-brev-operations-skill/archive/refs/tags/v1.1.1.zip
    Do not overwrite an existing checkout. Record the source URL and version.
 3. Read README.md, SKILL.md, SETUP_PROMPT.md, NOTICE.md, and
    references/execution-standard.md before executing the downloaded scripts.
@@ -98,8 +98,8 @@ The scripts in this repository never invoke Brev or start paid compute.
 Clone into a new directory, or extract the ZIP and open a terminal in its root:
 
 ```sh
-git clone --branch v1.1.1 --depth 1 https://github.com/Kian-hdr/isaac-sim-brev-operations.git
-cd isaac-sim-brev-operations
+git clone --branch v1.1.1 --depth 1 https://github.com/Kian-hdr/isaac-sim-brev-operations-skill.git
+cd isaac-sim-brev-operations-skill
 python3 scripts/validate_package.py
 python3 -m unittest discover -s tests -v
 python3 scripts/setup_smoke.py
